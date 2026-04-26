@@ -1,0 +1,19 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Avoid Apache MultiViews causing unexpected route resolution
+  <IfModule mod_negotiation.c>
+    Options -MultiViews
+  </IfModule>
+
+  # Allow existing files (CSS, JS, images)
+  RewriteCond %{REQUEST_FILENAME} -f
+  RewriteRule ^ - [L]
+
+  # Allow existing folders
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Redirect everything else to React (SPA)
+  RewriteRule . /index.html [L]
+</IfModule>

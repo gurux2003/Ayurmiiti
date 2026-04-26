@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-gray-300;
+  }
+  
+  body {
+    @apply bg-white text-gray-900 font-sans antialiased;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-brown text-white px-8 py-4 rounded-sm font-medium hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .btn-secondary {
+    @apply bg-gold text-white px-8 py-4 rounded-sm font-medium hover:bg-opacity-90 transition-all duration-300 transform hover:scale-105;
+  }
+  
+  .text-gradient {
+    @apply bg-gradient-to-r from-brown to-gold bg-clip-text text-transparent;
+  }
+}

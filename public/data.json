@@ -1,0 +1,46 @@
+{
+  "products": [
+    {
+      "id": "50g",
+      "name": "50g",
+      "price": 299,
+      "stock": 100,
+      "status": "active",
+      "description": "50g pack of premium Multani Mitti",
+      "image": "/product-image.jpeg",
+      "label": "Trial Pack",
+      "originalPrice": 399
+    },
+    {
+      "id": "100g",
+      "name": "100g",
+      "price": 499,
+      "stock": 150,
+      "status": "active",
+      "description": "100g pack of premium Multani Mitti",
+      "image": "/product-image.jpeg",
+      "label": "Most Popular",
+      "originalPrice": 699
+    },
+    {
+      "id": "200g",
+      "name": "200g",
+      "price": 899,
+      "stock": 75,
+      "status": "active",
+      "description": "200g pack of premium Multani Mitti",
+      "image": "/product-image.jpeg",
+      "label": "Best Value",
+      "originalPrice": 1299
+    }
+  ],
+  "orders": [],
+  "users": [],
+  "settings": {
+    "storeName": "Ayurmitti",
+    "email": "info@ayurmitti.com",
+    "phone": "+91 9636910582",
+    "address": "Rajasthan, India",
+    "freeShippingThreshold": 500
+  }
+}
